@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>user</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+     <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+     <nav class="navbar navbar-expand-lg sticky-top bg-success">
+        <div class="container">
+            <a class="navbar-brand text-white" href="#beranda">
+            Riwayat Cek BMI
+            </a>
+
+            <!-- Button Hamburger -->
+            <button class="nav-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+    
+    <nav class="navbar navbar expand sticky-top bg-success">
+        <div class="container">
+         <a class="navbar brand text-white" href="Beranda">
+            <a class="nav-link text-white" href="#dashboard">Dashboard</a>
+            <a class="nav-link text-white" href="#riwayatcek">Riwayat Cek</a>
+            <a class="nav-link text-white" href="#logout">Logout</a>
+         </a>
+         </div>
+         </nav>
+
+        <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+        h2 {
+            font-size: 1.2em;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        th, td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            color: #333;
+            font-weight: bold;
+        }
+    </style>
+
+     <h2>5. Halaman Riwayat Cek Kesehatan</h2>
+    <ul>
+        <li>Setelah mengklik tombol "Hitung BMI"</li>
+        <li>Data Tinggi Badan, Berat Badan, Hasil BMI, Kategori Kesehatan tersimpan ke localstorage.</li>
+        <li>Riwayat ditampilkan dalam bentuk data table seperti contoh dibawah ini:</li>
+    </ul>
+
+    <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Tinggi</th>
+                <th>Berat</th>
+                <th>BMI</th>
+                <th>Kategori</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>170 cm</td>
+                <td>60 kg</td>
+                <td>20.7</td>
+                <td>Normal</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>165 cm</td>
+                <td>80 kg</td>
+                <td>29.4</td>
+                <td>Overweight</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+        <p class="mb-1">UKK 2026 - AIRA</p>
+        <p class="mb-1">SMK DINAMIKA PEMBANGUNAN 2 JAKARTA</p>
+</footer>
+    <script src="js/riwayat.js"></script>
+    <script src="js/logout.js"></script>
+</body>
+</html>

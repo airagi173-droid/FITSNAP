@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>user</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+     <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+     <!-- Button Hamburger -->
+            <button class="nav-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+    
+    <nav class="navbar navbar expand sticky-top bg-success">
+        <div class="container">
+         <a class="navbar brand text-white" href="Beranda">
+            <a class="nav-link text-white" href="#dashboard">Dashboard</a>
+            <a class="nav-link text-white" href="#riwayatcek">Riwayat Cek</a>
+            <a class="nav-link text-white" href="logout.html">Logout</a>
+         </a>
+         </div>
+         </nav>
+
+ <!-- CONTENT -->
+<section class="d-flex align-items-center" style="min-height: 90vh;">
+         <div class="container text-center">
+         <h1 class="mb-3">SELAMAT DATANG, HALO USER</h1>
+         <p>Selamat datang dihalaman user,kamu bisa lihat informasi dan daftar pengguna.</p>
+    </div>
+</section>
+
+    <div class="container">
+         <div class="col md-4 my-5">
+            <h2>Kalkulator BMI</h2>
+            <label>Tinggi badan (m)</label>
+            <input type="number" id="tinggi" placeholder="contoh = 170"><br><br>
+         </div>
+    </div>
+
+            <div class="container">
+                <div class="col md-4 my-5">
+                    <form onsubmit="HitungBMI(beratKg, tinggiCm)">
+                    <label>Berat badan (kg)</label>
+                    <input type="number" id="berat" placeholder="contoh = 60"><br><br>
+                    <button type="submit">Hitung BMI</button>
+                    </form>
+                </div>
+            </div>
+
+            <h2>Hasil: <span id="hasilBMI"></span></h2>   
+            <h2>kategori: <span id="kategoriBMI"></span></h2>   
+
+             <table>
+        <thead>
+            <tr>
+                <th>No</th>
+                <th>Tinggi</th>
+                <th>Berat</th>
+                <th>BMI</th>
+                <th>Kategori</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>170 cm</td>
+                <td>60 kg</td>
+                <td>20.7</td>
+                <td>Normal</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>165 cm</td>
+                <td>80 kg</td>
+                <td>29.4</td>
+                <td>Overweight</td>
+            </tr>
+        </tbody>
+    </table>
+
+        <!--Footer-->
+       <footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+        <p class="mb-3">UKK 2026 - AIRA</p>
+        <p class="mb-3">SMK DINAMIKA PEMBANGUNAN 2 JAKARTA</p>
+        </div>
+        </footer>
+
+       <script src="js/HitungBMI.js"></script>
+</body>
+</html>

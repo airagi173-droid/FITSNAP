@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Logout</title>
+   <link rel="stylesheet" href="css/bootstrap.min.css">
+     <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+       
+    <nav class="navbar navbar-expand-lg sticky-top bg-success">
+        <div class="container">
+            <a class="navbar-brand text-white" href="#beranda">
+            FITSNAP
+            </a>
+
+            <!-- Button Hamburger -->
+            <button class="nav-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Bagian Menu -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link text-white" href="beranda"></a>
+                    <a class="nav-link text-white" href="#dashboard">Dashboard</a>
+                    <a class="nav-link text-white" href="#riwayatcek">Riwayat Cek</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+  <!-- Formulir Logout -->
+<section class="logout-section d-flex align-items-center">
+    <div class="container">
+        <div class="row justify-content-center align-items-center">
+
+            <!-- FORM -->
+            <div class="col-md-5">
+                <div class="logout-card p-4 shadow">
+                    <h2 class="text-center mb-4">Logout</h2>
+                     <h3>Apakah anda ingin keluar?</h3>
+                     <h6>Semua data akan hilang, jika anda keluar</h6>
+
+                                    <button onclick="logout()">Logout</button>
+                                    <a href="user.html">Batal</a>
+                            
+                        </div> 
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+       <script src="js/logout.js"></script>
+</body>
+</html>
